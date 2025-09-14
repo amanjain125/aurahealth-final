@@ -1,6 +1,6 @@
-# Aura Health
+# Aura Health - Merged Repository
 
-A health and wellness application with separate frontend and backend components.
+This is a merged repository containing both the frontend and backend components of the Aura Health application.
 
 ## Project Structure
 
